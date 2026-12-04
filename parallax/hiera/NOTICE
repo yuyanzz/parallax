@@ -1,0 +1,13 @@
+SAM 2 Hiera trunk and helper layers
+Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+https://github.com/facebookresearch/sam2
+Licensed under the Apache License, Version 2.0; see LICENSE in this directory.
+
+backbone.py, windows.py and layers.py retain the Hiera trunk and necessary
+helpers. The packaged adaptation adjusts imports, removes unused methods
+and checkpoint loading, and omits inline documentation.
+
+DropPath upstream attribution: https://github.com/huggingface/pytorch-image-models/blob/main/timm/layers/drop.py
+MLP upstream attribution: https://github.com/facebookresearch/MaskFormer/blob/main/mask_former/modeling/transformer/transformer_predictor.py
+Hiera: https://arxiv.org/abs/2306.00989
+Windowed positional embeddings: https://arxiv.org/abs/2311.05613
